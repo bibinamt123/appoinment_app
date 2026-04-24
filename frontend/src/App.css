@@ -1,0 +1,27 @@
+.container {
+  padding: 20px;
+}
+
+input, select, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+  background: #e6f2f5;
+  border: none;
+}
+
+button {
+  background: #00bcd4;
+  color: white;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+}
+
+.card {
+  margin: 10px;
+  padding: 15px;
+  background: white;
+  border-radius: 15px;
+}
